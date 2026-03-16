@@ -1,0 +1,6 @@
+@_2324802010335_LeThanhSang_HostAddress = http://localhost:5217
+
+GET {{_2324802010335_LeThanhSang_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

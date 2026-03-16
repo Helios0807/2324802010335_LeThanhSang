@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\source\\repos\\2324802010335_LeThanhSang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{377C9281-0F5F-44F0-9325-FEAC0D13B1A2}|..\\ProductService\\ProductService.csproj|c:\\users\\asus\\source\\repos\\productservice\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{021C9FE9-A2DB-408C-83E4-3A0EE89E1329}|..\\PricingService\\PricingService.csproj|c:\\users\\asus\\source\\repos\\pricingservice\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD3378A2-5AF1-4B14-A445-113C78251A99}|..\\PaymentService\\PaymentService.csproj|c:\\users\\asus\\source\\repos\\paymentservice\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BB9C3E9-417C-44BD-9619-F3B3CA7234D2}|..\\ProductService.Test\\ProductService.Test.csproj|c:\\users\\asus\\source\\repos\\productservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3262E39B-E427-4928-96FB-09CED50470F4}|..\\PricingService.Test\\PricingService.Test.csproj|c:\\users\\asus\\source\\repos\\pricingservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39B6DDD3-BE12-4182-A225-E3509627126C}|..\\PaymentService.Test\\PaymentService.Test.csproj|c:\\users\\asus\\source\\repos\\paymentservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProductService\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\ProductService\\Class1.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProductService\\Class1.cs",
+              "RelativeToolTip": "..\\ProductService\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T06:13:52.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\PricingService\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\PricingService\\Class1.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\PricingService\\Class1.cs",
+              "RelativeToolTip": "..\\PricingService\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T06:12:56.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\PaymentService\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\PaymentService\\Class1.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\PaymentService\\Class1.cs",
+              "RelativeToolTip": "..\\PaymentService\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T06:12:33.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\ProductService.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\ProductService.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\ProductService.Test\\UnitTest1.cs",
+              "RelativeToolTip": "..\\ProductService.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T06:11:58.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\PricingService.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\PricingService.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\PricingService.Test\\UnitTest1.cs",
+              "RelativeToolTip": "..\\PricingService.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T06:10:38.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\source\\repos\\PaymentService.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\PaymentService.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\ASUS\\source\\repos\\PaymentService.Test\\UnitTest1.cs",
+              "RelativeToolTip": "..\\PaymentService.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T06:10:00.734Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
